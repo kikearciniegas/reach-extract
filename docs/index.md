@@ -29,6 +29,20 @@ LLM agent loads only when needed.
 | [Claude plugin](claude-plugin.md) | Native Claude Code/Cowork installation, validation, and submission |
 | [ChatGPT submission](chatgpt-plugin-submission.md) | OpenAI listing material, evaluations, and portal normalization |
 
+## Project documents
+
+Standard project documents. Each summarizes and links to the document that owns
+the detail.
+
+| Document | Use it for |
+| --- | --- |
+| [Product requirements](prd.md) | Purpose, users, scope, non-goals, open product decisions |
+| [Technical requirements](trd.md) | Stack, constraints, quality gates, integrations |
+| [App flow](app-flow.md) | CLI and agent journeys, including error and empty paths |
+| [Design brief](design-brief.md) | Output conventions, tone, and listing material (no GUI) |
+| [Backend schema](backend-schema.md) | Evidence bundle files and platform registry |
+| [Implementation plan](implementation-plan.md) | Delivered work, open items, gates, owner decisions |
+
 ## Agent-facing canonical references
 
 These live inside the portable skill so any compatible agent can load them
